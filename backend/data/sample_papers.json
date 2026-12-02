@@ -1,0 +1,100 @@
+[
+ {
+  "id": "sample-0001",
+  "title": "Curriculum Schedules for Low-Resource Speech Recognition",
+  "categories": "eess.AS",
+  "abstract": "We study how the order of training examples affects speech recognition when only a few hours of transcribed audio exist. Sorting utterances from short and clean to long and noisy reduces word error rate compared with random ordering. The gain is largest in the first epochs and shrinks as more data becomes available. We release the schedules so that others can reproduce the comparison.",
+  "note": "Fictional sample abstract written for this demo."
+ },
+ {
+  "id": "sample-0002",
+  "title": "Detecting Leaf Disease with Lightweight Convolutional Networks",
+  "categories": "cs.CV",
+  "abstract": "Farmers need plant disease diagnosis that runs on a phone without a network connection. We compress a convolutional network with pruning and quantisation until it fits in four megabytes. The compressed model keeps most of its accuracy on leaf photographs taken in the field. Errors concentrate on early-stage infections where lesions are small.",
+  "note": "Fictional sample abstract written for this demo."
+ },
+ {
+  "id": "sample-0003",
+  "title": "Why Gradient Boosting Still Wins on Tabular Data",
+  "categories": "cs.LG",
+  "abstract": "Deep networks dominate images and text, yet tree ensembles remain hard to beat on spreadsheets. We compare gradient boosted trees with several neural architectures across forty tabular benchmarks. Boosted trees win on most datasets and need far less tuning. Neural models close the gap only when datasets are very large or contain many smooth numeric features.",
+  "note": "Fictional sample abstract written for this demo."
+ },
+ {
+  "id": "sample-0004",
+  "title": "Retrieval Augmented Generation Reduces Unsupported Claims",
+  "categories": "cs.CL",
+  "abstract": "Language models sometimes state facts that no source supports. We give the model retrieved passages and ask it to cite them while answering. Human raters find fewer unsupported claims when retrieval is used. Quality depends strongly on the retriever: irrelevant passages make answers worse than using no retrieval at all.",
+  "note": "Fictional sample abstract written for this demo."
+ },
+ {
+  "id": "sample-0005",
+  "title": "Forecasting Retail Demand During Promotions",
+  "categories": "stat.AP",
+  "abstract": "Promotions create sudden spikes that standard forecasting methods miss. We add promotion calendars and price features to a hierarchical forecasting model. The model lowers error on promoted days without hurting ordinary days. Simple seasonal baselines remain competitive for slow-moving products.",
+  "note": "Fictional sample abstract written for this demo."
+ },
+ {
+  "id": "sample-0006",
+  "title": "Monitoring Data Drift in Deployed Classifiers",
+  "categories": "cs.LG",
+  "abstract": "A model that performed well at launch can degrade silently as incoming data changes. We compare statistical tests that flag drift using only unlabeled production inputs. Tests on model confidence detect harmful drift earlier than tests on raw features. We recommend alerting on sustained shifts rather than single windows to avoid false alarms.",
+  "note": "Fictional sample abstract written for this demo."
+ },
+ {
+  "id": "sample-0007",
+  "title": "Mapping Urban Growth from Multispectral Satellite Imagery",
+  "categories": "cs.CV",
+  "abstract": "Cities expand faster than official maps are updated. We classify land cover in multispectral satellite tiles and compare maps across years to measure growth. Built-up area is detected reliably, while bare soil and construction sites are often confused. Adding a near-infrared vegetation index improves separation of farmland from grassland.",
+  "note": "Fictional sample abstract written for this demo."
+ },
+ {
+  "id": "sample-0008",
+  "title": "Clustering Active Fire Detections into Wildfire Events",
+  "categories": "physics.geo-ph",
+  "abstract": "Satellites report thousands of individual hot pixels each day. We group detections that are close in space and time into fire events using density-based clustering. Event-level summaries make it easier to rank fires by size and intensity. Small agricultural burns are a common source of false alerts and can be filtered by persistence.",
+  "note": "Fictional sample abstract written for this demo."
+ },
+ {
+  "id": "sample-0009",
+  "title": "Streaming Feature Stores for Real-Time Fraud Scoring",
+  "categories": "cs.DB",
+  "abstract": "Card fraud must be scored within milliseconds of a transaction. We describe a streaming feature store that keeps rolling counts per card and merchant. Serving features from memory keeps latency low under heavy load. Most of the detection gain comes from velocity features such as transactions per minute.",
+  "note": "Fictional sample abstract written for this demo."
+ },
+ {
+  "id": "sample-0010",
+  "title": "Caching Strategies for Large Language Model Services",
+  "categories": "cs.DC",
+  "abstract": "Serving language models is expensive because every request consumes compute. We evaluate exact-match and semantic caching in front of a model endpoint. Exact-match caching is safe and removes a meaningful share of repeated requests. Semantic caching saves more but occasionally returns an answer to a subtly different question.",
+  "note": "Fictional sample abstract written for this demo."
+ },
+ {
+  "id": "sample-0011",
+  "title": "Extracting Key Fields from Scanned Receipts",
+  "categories": "cs.CV",
+  "abstract": "Expense processing requires the vendor, date and total from each receipt. We combine optical character recognition with a layout-aware tagger. Totals are the hardest field because receipts print several similar amounts. Rule-based post-processing that checks arithmetic consistency corrects many total errors.",
+  "note": "Fictional sample abstract written for this demo."
+ },
+ {
+  "id": "sample-0012",
+  "title": "Natural Language Interfaces to Geographic Databases",
+  "categories": "cs.HC",
+  "abstract": "People want to ask maps questions in everyday language. We translate questions into structured spatial queries over an open map database. Distance phrases such as within walking distance are a major source of ambiguity. Showing the generated query to users helps them notice and correct misunderstandings.",
+  "note": "Fictional sample abstract written for this demo."
+ },
+ {
+  "id": "sample-0013",
+  "title": "Salary Transparency and Developer Mobility",
+  "categories": "econ.GN",
+  "abstract": "Public salary surveys change how developers negotiate. We analyse survey responses to relate pay to experience, role and country. Pay rises steeply in the first decade of experience and flattens afterwards. Remote work weakens, but does not remove, the link between location and pay.",
+  "note": "Fictional sample abstract written for this demo."
+ },
+ {
+  "id": "sample-0014",
+  "title": "Taxi Trip Patterns Reveal the Rhythm of a City",
+  "categories": "physics.soc-ph",
+  "abstract": "Trip records show when and where a city is active. We aggregate pickups by zone and hour to describe daily and weekly rhythms. Weekday mornings concentrate in residential zones while evenings concentrate in entertainment districts. Airport trips follow flight schedules rather than commuting hours.",
+  "note": "Fictional sample abstract written for this demo."
+ }
+]

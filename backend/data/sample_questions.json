@@ -1,0 +1,42 @@
+[
+ {
+  "question": "Do tree models beat neural networks on tabular datasets?",
+  "relevant_id": "sample-0003"
+ },
+ {
+  "question": "How can I detect when a deployed model is drifting?",
+  "relevant_id": "sample-0006"
+ },
+ {
+  "question": "Does retrieval help language models avoid making things up?",
+  "relevant_id": "sample-0004"
+ },
+ {
+  "question": "How do you group satellite fire pixels into events?",
+  "relevant_id": "sample-0008"
+ },
+ {
+  "question": "What features matter most for real-time card fraud detection?",
+  "relevant_id": "sample-0009"
+ },
+ {
+  "question": "Is semantic caching safe for LLM requests?",
+  "relevant_id": "sample-0010"
+ },
+ {
+  "question": "Which receipt field is hardest to extract?",
+  "relevant_id": "sample-0011"
+ },
+ {
+  "question": "When do airport taxi trips happen?",
+  "relevant_id": "sample-0014"
+ },
+ {
+  "question": "How does experience affect developer pay?",
+  "relevant_id": "sample-0013"
+ },
+ {
+  "question": "Can a plant disease model run on a phone?",
+  "relevant_id": "sample-0002"
+ }
+]
